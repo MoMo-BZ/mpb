@@ -1,0 +1,6 @@
+interface:
+  display_name: "mpb"
+  short_description: "Make the prompt better"
+  default_prompt: "$mpb Optimize this prompt: [paste prompt here]"
+policy:
+  allow_implicit_invocation: true
